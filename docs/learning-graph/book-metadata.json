@@ -2,23 +2,24 @@
   "metrics": {
     "concepts": 307,
     "chapters": 23,
-    "microsims": 1,
+    "microsims": 51,
     "stories": 0,
+    "labs": 0,
     "glossaryTerms": 307,
-    "faqs": 0,
-    "quizQuestions": 0,
-    "chapterQuizzes": 0,
+    "faqs": 89,
+    "quizQuestions": 230,
+    "chapterQuizzes": 23,
     "chapterReferences": 0,
     "references": 0,
     "diagrams": 50,
-    "equations": 0,
-    "words": 89359,
-    "links": 98,
+    "equations": 6566,
+    "words": 142307,
+    "links": 423,
     "appendices": 0,
     "mascotImages": 7,
     "developmentStage": "Not specified",
-    "equivalentPages": 370
+    "equivalentPages": 607
   },
-  "metricsGeneratedBy": "Book Metrics Python Program v0.08",
-  "metricsGeneratedOn": "June 03, 2026 at 12:10 PM"
+  "metricsGeneratedBy": "Book Metrics Python Program v0.10",
+  "metricsGeneratedOn": "October 25, 2026 at 01:29 PM"
 }
