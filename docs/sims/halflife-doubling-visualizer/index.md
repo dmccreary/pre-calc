@@ -1,7 +1,7 @@
 ---
 title: Half-Life and Doubling-Time Visualizer
 description: Interactive p5.js MicroSim for half-life and doubling-time visualizer.
-image: /sims/halflife-doubling-visualizer/halflife-doubling-visualizer.png
+image: sims/halflife-doubling-visualizer/halflife-doubling-visualizer.png
 og:image: /sims/halflife-doubling-visualizer/halflife-doubling-visualizer.png
 twitter:image: /sims/halflife-doubling-visualizer/halflife-doubling-visualizer.png
 social:

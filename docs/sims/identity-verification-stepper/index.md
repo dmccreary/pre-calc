@@ -1,7 +1,7 @@
 ---
 title: Identity Verification Worked Examples
 description: Interactive p5.js MicroSim for identity verification worked examples.
-image: /sims/identity-verification-stepper/identity-verification-stepper.png
+image: sims/identity-verification-stepper/identity-verification-stepper.png
 og:image: /sims/identity-verification-stepper/identity-verification-stepper.png
 twitter:image: /sims/identity-verification-stepper/identity-verification-stepper.png
 social:

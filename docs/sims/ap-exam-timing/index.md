@@ -1,7 +1,7 @@
 ---
 title: AP Exam Timing Planner
 description: Interactive p5.js MicroSim for ap exam timing planner.
-image: /sims/ap-exam-timing/ap-exam-timing.png
+image: sims/ap-exam-timing/ap-exam-timing.png
 og:image: /sims/ap-exam-timing/ap-exam-timing.png
 twitter:image: /sims/ap-exam-timing/ap-exam-timing.png
 social:

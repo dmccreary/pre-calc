@@ -1,7 +1,7 @@
 ---
 title: Sinusoidal Model Builder
 description: Interactive p5.js MicroSim for sinusoidal model builder.
-image: /sims/sinusoidal-model-builder/sinusoidal-model-builder.png
+image: sims/sinusoidal-model-builder/sinusoidal-model-builder.png
 og:image: /sims/sinusoidal-model-builder/sinusoidal-model-builder.png
 twitter:image: /sims/sinusoidal-model-builder/sinusoidal-model-builder.png
 social:

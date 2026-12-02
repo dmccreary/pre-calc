@@ -1,7 +1,7 @@
 ---
 title: Exponential Growth vs Decay Explorer
 description: Interactive p5.js MicroSim for exponential growth vs decay explorer.
-image: /sims/exponential-growth-vs-decay/exponential-growth-vs-decay.png
+image: sims/exponential-growth-vs-decay/exponential-growth-vs-decay.png
 og:image: /sims/exponential-growth-vs-decay/exponential-growth-vs-decay.png
 twitter:image: /sims/exponential-growth-vs-decay/exponential-growth-vs-decay.png
 social:

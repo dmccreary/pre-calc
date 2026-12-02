@@ -1,7 +1,7 @@
 ---
 title: Function Composition Pipeline
 description: Interactive p5.js MicroSim for function composition pipeline.
-image: /sims/function-composition-pipeline/function-composition-pipeline.png
+image: sims/function-composition-pipeline/function-composition-pipeline.png
 og:image: /sims/function-composition-pipeline/function-composition-pipeline.png
 twitter:image: /sims/function-composition-pipeline/function-composition-pipeline.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Three Forms of a Parabola
 description: Interactive p5.js MicroSim for three forms of a parabola.
-image: /sims/three-forms-parabola/three-forms-parabola.png
+image: sims/three-forms-parabola/three-forms-parabola.png
 og:image: /sims/three-forms-parabola/three-forms-parabola.png
 twitter:image: /sims/three-forms-parabola/three-forms-parabola.png
 social:

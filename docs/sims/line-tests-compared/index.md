@@ -1,7 +1,7 @@
 ---
 title: Vertical and Horizontal Line Tests Compared
 description: Interactive p5.js MicroSim for vertical and horizontal line tests compared.
-image: /sims/line-tests-compared/line-tests-compared.png
+image: sims/line-tests-compared/line-tests-compared.png
 og:image: /sims/line-tests-compared/line-tests-compared.png
 twitter:image: /sims/line-tests-compared/line-tests-compared.png
 social:

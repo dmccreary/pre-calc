@@ -1,7 +1,7 @@
 ---
 title: Notation Translator
 description: Interactive p5.js MicroSim for notation translator.
-image: /sims/notation-translator/notation-translator.png
+image: sims/notation-translator/notation-translator.png
 og:image: /sims/notation-translator/notation-translator.png
 twitter:image: /sims/notation-translator/notation-translator.png
 social:

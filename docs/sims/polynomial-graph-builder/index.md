@@ -1,7 +1,7 @@
 ---
 title: Polynomial Graph Builder
 description: Interactive p5.js MicroSim for polynomial graph builder.
-image: /sims/polynomial-graph-builder/polynomial-graph-builder.png
+image: sims/polynomial-graph-builder/polynomial-graph-builder.png
 og:image: /sims/polynomial-graph-builder/polynomial-graph-builder.png
 twitter:image: /sims/polynomial-graph-builder/polynomial-graph-builder.png
 social:

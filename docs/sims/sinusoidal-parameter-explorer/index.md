@@ -1,7 +1,7 @@
 ---
 title: Sinusoidal Parameter Explorer
 description: Interactive p5.js MicroSim for sinusoidal parameter explorer.
-image: /sims/sinusoidal-parameter-explorer/sinusoidal-parameter-explorer.png
+image: sims/sinusoidal-parameter-explorer/sinusoidal-parameter-explorer.png
 og:image: /sims/sinusoidal-parameter-explorer/sinusoidal-parameter-explorer.png
 twitter:image: /sims/sinusoidal-parameter-explorer/sinusoidal-parameter-explorer.png
 social:

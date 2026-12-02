@@ -1,7 +1,7 @@
 ---
 title: Secant Line Explorer
 description: Interactive p5.js MicroSim for secant line explorer.
-image: /sims/secant-line-explorer/secant-line-explorer.png
+image: sims/secant-line-explorer/secant-line-explorer.png
 og:image: /sims/secant-line-explorer/secant-line-explorer.png
 twitter:image: /sims/secant-line-explorer/secant-line-explorer.png
 social:

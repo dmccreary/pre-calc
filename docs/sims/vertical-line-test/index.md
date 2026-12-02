@@ -1,7 +1,7 @@
 ---
 title: Vertical Line Test Explorer
 description: Interactive p5.js MicroSim for vertical line test explorer.
-image: /sims/vertical-line-test/vertical-line-test.png
+image: sims/vertical-line-test/vertical-line-test.png
 og:image: /sims/vertical-line-test/vertical-line-test.png
 twitter:image: /sims/vertical-line-test/vertical-line-test.png
 social:

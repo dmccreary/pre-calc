@@ -1,7 +1,7 @@
 ---
 title: Unit Circle to Sine Graph Animation
 description: Interactive p5.js MicroSim for unit circle to sine graph animation.
-image: /sims/circle-to-sine-graph/circle-to-sine-graph.png
+image: sims/circle-to-sine-graph/circle-to-sine-graph.png
 og:image: /sims/circle-to-sine-graph/circle-to-sine-graph.png
 twitter:image: /sims/circle-to-sine-graph/circle-to-sine-graph.png
 social:

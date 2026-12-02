@@ -1,7 +1,7 @@
 ---
 title: Polar-Rectangular Converter
 description: Interactive p5.js MicroSim for polar-rectangular converter.
-image: /sims/polar-rectangular-converter/polar-rectangular-converter.png
+image: sims/polar-rectangular-converter/polar-rectangular-converter.png
 og:image: /sims/polar-rectangular-converter/polar-rectangular-converter.png
 twitter:image: /sims/polar-rectangular-converter/polar-rectangular-converter.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Sum Formula Geometric Proof
 description: Interactive p5.js MicroSim for sum formula geometric proof.
-image: /sims/sum-formula-proof/sum-formula-proof.png
+image: sims/sum-formula-proof/sum-formula-proof.png
 og:image: /sims/sum-formula-proof/sum-formula-proof.png
 twitter:image: /sims/sum-formula-proof/sum-formula-proof.png
 social:

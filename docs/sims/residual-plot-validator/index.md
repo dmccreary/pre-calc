@@ -1,7 +1,7 @@
 ---
 title: Residual Plot Validator
 description: Interactive p5.js MicroSim for residual plot validator.
-image: /sims/residual-plot-validator/residual-plot-validator.png
+image: sims/residual-plot-validator/residual-plot-validator.png
 og:image: /sims/residual-plot-validator/residual-plot-validator.png
 twitter:image: /sims/residual-plot-validator/residual-plot-validator.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Six-Function Evaluation Wheel
 description: Interactive p5.js MicroSim for six-function evaluation wheel.
-image: /sims/six-function-evaluation-wheel/six-function-evaluation-wheel.png
+image: sims/six-function-evaluation-wheel/six-function-evaluation-wheel.png
 og:image: /sims/six-function-evaluation-wheel/six-function-evaluation-wheel.png
 twitter:image: /sims/six-function-evaluation-wheel/six-function-evaluation-wheel.png
 social:

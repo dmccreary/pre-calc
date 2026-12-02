@@ -1,7 +1,7 @@
 ---
 title: Rational Function Explorer
 description: Interactive p5.js MicroSim for rational function explorer.
-image: /sims/rational-function-explorer/rational-function-explorer.png
+image: sims/rational-function-explorer/rational-function-explorer.png
 og:image: /sims/rational-function-explorer/rational-function-explorer.png
 twitter:image: /sims/rational-function-explorer/rational-function-explorer.png
 social:

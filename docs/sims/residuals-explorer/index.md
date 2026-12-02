@@ -1,7 +1,7 @@
 ---
 title: Residuals and the Line of Best Fit
 description: Interactive p5.js MicroSim for residuals and the line of best fit.
-image: /sims/residuals-explorer/residuals-explorer.png
+image: sims/residuals-explorer/residuals-explorer.png
 og:image: /sims/residuals-explorer/residuals-explorer.png
 twitter:image: /sims/residuals-explorer/residuals-explorer.png
 social:

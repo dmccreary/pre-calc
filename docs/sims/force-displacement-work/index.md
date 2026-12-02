@@ -1,7 +1,7 @@
 ---
 title: Force and Displacement Workout
 description: Interactive p5.js MicroSim for force and displacement workout.
-image: /sims/force-displacement-work/force-displacement-work.png
+image: sims/force-displacement-work/force-displacement-work.png
 og:image: /sims/force-displacement-work/force-displacement-work.png
 twitter:image: /sims/force-displacement-work/force-displacement-work.png
 social:

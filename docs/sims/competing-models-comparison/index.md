@@ -1,7 +1,7 @@
 ---
 title: Competing Models Comparison
 description: Interactive p5.js MicroSim for competing models comparison.
-image: /sims/competing-models-comparison/competing-models-comparison.png
+image: sims/competing-models-comparison/competing-models-comparison.png
 og:image: /sims/competing-models-comparison/competing-models-comparison.png
 twitter:image: /sims/competing-models-comparison/competing-models-comparison.png
 social:

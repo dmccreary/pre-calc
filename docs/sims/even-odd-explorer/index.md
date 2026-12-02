@@ -1,7 +1,7 @@
 ---
 title: Even and Odd Function Explorer
 description: Interactive p5.js MicroSim for even and odd function explorer.
-image: /sims/even-odd-explorer/even-odd-explorer.png
+image: sims/even-odd-explorer/even-odd-explorer.png
 og:image: /sims/even-odd-explorer/even-odd-explorer.png
 twitter:image: /sims/even-odd-explorer/even-odd-explorer.png
 social:

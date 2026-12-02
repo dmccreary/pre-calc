@@ -1,7 +1,7 @@
 ---
 title: Synthetic Division Animator
 description: Interactive p5.js MicroSim for synthetic division animator.
-image: /sims/synthetic-division-animator/synthetic-division-animator.png
+image: sims/synthetic-division-animator/synthetic-division-animator.png
 og:image: /sims/synthetic-division-animator/synthetic-division-animator.png
 twitter:image: /sims/synthetic-division-animator/synthetic-division-animator.png
 social:

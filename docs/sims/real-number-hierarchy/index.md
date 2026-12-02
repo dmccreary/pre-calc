@@ -1,7 +1,7 @@
 ---
 title: Real Number System Hierarchy
 description: Interactive p5.js MicroSim for real number system hierarchy.
-image: /sims/real-number-hierarchy/real-number-hierarchy.png
+image: sims/real-number-hierarchy/real-number-hierarchy.png
 og:image: /sims/real-number-hierarchy/real-number-hierarchy.png
 twitter:image: /sims/real-number-hierarchy/real-number-hierarchy.png
 social:

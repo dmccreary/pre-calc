@@ -1,7 +1,7 @@
 ---
 title: Arithmetic vs Geometric Sequence Explorer
 description: Interactive p5.js MicroSim for arithmetic vs geometric sequence explorer.
-image: /sims/arithmetic-vs-geometric-explorer/arithmetic-vs-geometric-explorer.png
+image: sims/arithmetic-vs-geometric-explorer/arithmetic-vs-geometric-explorer.png
 og:image: /sims/arithmetic-vs-geometric-explorer/arithmetic-vs-geometric-explorer.png
 twitter:image: /sims/arithmetic-vs-geometric-explorer/arithmetic-vs-geometric-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Transformation Sandbox
 description: Interactive p5.js MicroSim for transformation sandbox.
-image: /sims/transformation-sandbox/transformation-sandbox.png
+image: sims/transformation-sandbox/transformation-sandbox.png
 og:image: /sims/transformation-sandbox/transformation-sandbox.png
 twitter:image: /sims/transformation-sandbox/transformation-sandbox.png
 social:

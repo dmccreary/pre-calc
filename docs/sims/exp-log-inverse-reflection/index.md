@@ -1,7 +1,7 @@
 ---
 title: Exponential and Logarithm as Inverse Reflections
 description: Interactive p5.js MicroSim for exponential and logarithm as inverse reflections.
-image: /sims/exp-log-inverse-reflection/exp-log-inverse-reflection.png
+image: sims/exp-log-inverse-reflection/exp-log-inverse-reflection.png
 og:image: /sims/exp-log-inverse-reflection/exp-log-inverse-reflection.png
 twitter:image: /sims/exp-log-inverse-reflection/exp-log-inverse-reflection.png
 social:

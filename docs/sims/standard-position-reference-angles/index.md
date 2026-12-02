@@ -1,7 +1,7 @@
 ---
 title: Standard Position and Reference Angles Explorer
 description: Interactive p5.js MicroSim for standard position and reference angles explorer.
-image: /sims/standard-position-reference-angles/standard-position-reference-angles.png
+image: sims/standard-position-reference-angles/standard-position-reference-angles.png
 og:image: /sims/standard-position-reference-angles/standard-position-reference-angles.png
 twitter:image: /sims/standard-position-reference-angles/standard-position-reference-angles.png
 social:

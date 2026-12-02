@@ -1,7 +1,7 @@
 ---
 title: Leading Term Test Sandbox
 description: Interactive p5.js MicroSim for leading term test sandbox.
-image: /sims/leading-term-test-sandbox/leading-term-test-sandbox.png
+image: sims/leading-term-test-sandbox/leading-term-test-sandbox.png
 og:image: /sims/leading-term-test-sandbox/leading-term-test-sandbox.png
 twitter:image: /sims/leading-term-test-sandbox/leading-term-test-sandbox.png
 social:

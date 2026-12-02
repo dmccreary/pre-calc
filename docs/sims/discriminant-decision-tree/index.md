@@ -1,7 +1,7 @@
 ---
 title: Discriminant Decision Tree
 description: Interactive p5.js MicroSim for discriminant decision tree.
-image: /sims/discriminant-decision-tree/discriminant-decision-tree.png
+image: sims/discriminant-decision-tree/discriminant-decision-tree.png
 og:image: /sims/discriminant-decision-tree/discriminant-decision-tree.png
 twitter:image: /sims/discriminant-decision-tree/discriminant-decision-tree.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Matrix Multiplication Walkthrough
 description: Interactive p5.js MicroSim for matrix multiplication walkthrough.
-image: /sims/matrix-multiplication/matrix-multiplication.png
+image: sims/matrix-multiplication/matrix-multiplication.png
 og:image: /sims/matrix-multiplication/matrix-multiplication.png
 twitter:image: /sims/matrix-multiplication/matrix-multiplication.png
 social:

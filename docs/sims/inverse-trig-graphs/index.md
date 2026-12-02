@@ -1,7 +1,7 @@
 ---
 title: Inverse Trig Graph Explorer
 description: Interactive p5.js MicroSim for inverse trig graph explorer.
-image: /sims/inverse-trig-graphs/inverse-trig-graphs.png
+image: sims/inverse-trig-graphs/inverse-trig-graphs.png
 og:image: /sims/inverse-trig-graphs/inverse-trig-graphs.png
 twitter:image: /sims/inverse-trig-graphs/inverse-trig-graphs.png
 social:

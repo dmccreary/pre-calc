@@ -1,7 +1,7 @@
 ---
 title: Linear Transformation Visualizer
 description: Interactive p5.js MicroSim for linear transformation visualizer.
-image: /sims/linear-transformation/linear-transformation.png
+image: sims/linear-transformation/linear-transformation.png
 og:image: /sims/linear-transformation/linear-transformation.png
 twitter:image: /sims/linear-transformation/linear-transformation.png
 social:

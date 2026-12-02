@@ -1,7 +1,7 @@
 ---
 title: Three-Form Translator
 description: Interactive p5.js MicroSim for three-form translator.
-image: /sims/linear-form-translator/linear-form-translator.png
+image: sims/linear-form-translator/linear-form-translator.png
 og:image: /sims/linear-form-translator/linear-form-translator.png
 twitter:image: /sims/linear-form-translator/linear-form-translator.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Function Behavior Labeler
 description: Interactive p5.js MicroSim for function behavior labeler.
-image: /sims/function-behavior-labeler/function-behavior-labeler.png
+image: sims/function-behavior-labeler/function-behavior-labeler.png
 og:image: /sims/function-behavior-labeler/function-behavior-labeler.png
 twitter:image: /sims/function-behavior-labeler/function-behavior-labeler.png
 social:

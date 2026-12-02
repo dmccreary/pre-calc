@@ -1,7 +1,7 @@
 ---
 title: Function Machine
 description: Interactive p5.js MicroSim for function machine.
-image: /sims/function-machine/function-machine.png
+image: sims/function-machine/function-machine.png
 og:image: /sims/function-machine/function-machine.png
 twitter:image: /sims/function-machine/function-machine.png
 social:

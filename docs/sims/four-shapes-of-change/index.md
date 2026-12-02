@@ -1,7 +1,7 @@
 ---
 title: The Four Shapes of Change
 description: Interactive p5.js MicroSim for the four shapes of change.
-image: /sims/four-shapes-of-change/four-shapes-of-change.png
+image: sims/four-shapes-of-change/four-shapes-of-change.png
 og:image: /sims/four-shapes-of-change/four-shapes-of-change.png
 twitter:image: /sims/four-shapes-of-change/four-shapes-of-change.png
 social:

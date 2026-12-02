@@ -1,7 +1,7 @@
 ---
 title: Vector Operations Playground
 description: Interactive p5.js MicroSim for vector operations playground.
-image: /sims/vector-operations/vector-operations.png
+image: sims/vector-operations/vector-operations.png
 og:image: /sims/vector-operations/vector-operations.png
 twitter:image: /sims/vector-operations/vector-operations.png
 social:

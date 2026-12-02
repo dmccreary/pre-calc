@@ -1,7 +1,7 @@
 ---
 title: Daylight Hours by Latitude
 description: Interactive p5.js MicroSim for daylight hours by latitude.
-image: /sims/daylight-hours-by-latitude/daylight-hours-by-latitude.png
+image: sims/daylight-hours-by-latitude/daylight-hours-by-latitude.png
 og:image: /sims/daylight-hours-by-latitude/daylight-hours-by-latitude.png
 twitter:image: /sims/daylight-hours-by-latitude/daylight-hours-by-latitude.png
 social:

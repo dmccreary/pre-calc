@@ -1,7 +1,7 @@
 ---
 title: Transformation Composer
 description: Interactive p5.js MicroSim for transformation composer.
-image: /sims/transformation-composer/transformation-composer.png
+image: sims/transformation-composer/transformation-composer.png
 og:image: /sims/transformation-composer/transformation-composer.png
 twitter:image: /sims/transformation-composer/transformation-composer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Six Trig Graph Comparison
 description: Interactive p5.js MicroSim for six trig graph comparison.
-image: /sims/six-trig-graphs/six-trig-graphs.png
+image: sims/six-trig-graphs/six-trig-graphs.png
 og:image: /sims/six-trig-graphs/six-trig-graphs.png
 twitter:image: /sims/six-trig-graphs/six-trig-graphs.png
 social:

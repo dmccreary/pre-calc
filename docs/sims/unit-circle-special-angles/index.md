@@ -1,7 +1,7 @@
 ---
 title: Unit Circle with Special Angles and Coordinates
 description: Interactive p5.js MicroSim for unit circle with special angles and coordinates.
-image: /sims/unit-circle-special-angles/unit-circle-special-angles.png
+image: sims/unit-circle-special-angles/unit-circle-special-angles.png
 og:image: /sims/unit-circle-special-angles/unit-circle-special-angles.png
 twitter:image: /sims/unit-circle-special-angles/unit-circle-special-angles.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Coordinate Plane Explorer
 description: Interactive p5.js MicroSim for coordinate plane explorer.
-image: /sims/coordinate-plane-explorer/coordinate-plane-explorer.png
+image: sims/coordinate-plane-explorer/coordinate-plane-explorer.png
 og:image: /sims/coordinate-plane-explorer/coordinate-plane-explorer.png
 twitter:image: /sims/coordinate-plane-explorer/coordinate-plane-explorer.png
 social:

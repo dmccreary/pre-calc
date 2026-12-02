@@ -1,7 +1,7 @@
 ---
 title: Right Triangle SOH-CAH-TOA Visualizer
 description: Interactive p5.js MicroSim for right triangle soh-cah-toa visualizer.
-image: /sims/right-triangle-soh-cah-toa/right-triangle-soh-cah-toa.png
+image: sims/right-triangle-soh-cah-toa/right-triangle-soh-cah-toa.png
 og:image: /sims/right-triangle-soh-cah-toa/right-triangle-soh-cah-toa.png
 twitter:image: /sims/right-triangle-soh-cah-toa/right-triangle-soh-cah-toa.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Inverse as Reflection Across y = x
 description: Interactive p5.js MicroSim for inverse as reflection across y = x.
-image: /sims/inverse-reflection-yx/inverse-reflection-yx.png
+image: sims/inverse-reflection-yx/inverse-reflection-yx.png
 og:image: /sims/inverse-reflection-yx/inverse-reflection-yx.png
 twitter:image: /sims/inverse-reflection-yx/inverse-reflection-yx.png
 social:

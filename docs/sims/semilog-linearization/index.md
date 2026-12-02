@@ -1,7 +1,7 @@
 ---
 title: Linear vs Semi-Log Plot of Exponential Data
 description: Interactive p5.js MicroSim for linear vs semi-log plot of exponential data.
-image: /sims/semilog-linearization/semilog-linearization.png
+image: sims/semilog-linearization/semilog-linearization.png
 og:image: /sims/semilog-linearization/semilog-linearization.png
 twitter:image: /sims/semilog-linearization/semilog-linearization.png
 social:

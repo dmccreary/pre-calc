@@ -44,6 +44,8 @@ nav:
     - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
     - FAQ Quality Report: learning-graph/faq-quality-report.md
     - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
+    - Book Metrics: learning-graph/book-metrics.md
+    - Chapter Metrics: learning-graph/chapter-metrics.md
     - Mascot Test: learning-graph/mascot-test.md
 
   - Prompts:
@@ -114,6 +116,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
   palette:
@@ -134,7 +138,11 @@ theme:
 plugins:
   - search
   - social
-  - social_override
+
+# MkDocs-only guard: warns on `mkdocs serve` (Zensical never loads this --
+# see hooks/mkdocs_serve_warning.py).
+hooks:
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   - md_in_html
@@ -156,10 +164,23 @@ extra_javascript:
   - js/extra.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
-# Watch these files for changes to trigger a rebuild
-watch:
-  - docs
-  - mkdocs.yml
+# Scratch/dev files that exist in docs/ but should never ship in the built
+# site: scratch TODO notes, the screenshot-capture job queue, and the raw
+# mascot-image-generation prompt text (the mascot character-reference sheet
+# itself is intentionally left in the build, unlinked, as author reference --
+# same convention as zensical-test's own character-sheet.md).
+exclude_docs: |
+  **/TODO.md
+  **/TODO.txt
+  **/TODO/**
+  **/mascot-prompts.md
+  **/*image-prompt*.md
+  **/*image-prompts*.md
+  **/*cover-prompt*.md
+  **/*cover-image-prompt*.md
+
+# No `watch:` block: both builders already watch docs_dir and mkdocs.yml
+# natively, so a block listing just those two added nothing.
 
 copyright: Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 

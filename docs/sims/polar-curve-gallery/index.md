@@ -1,7 +1,7 @@
 ---
 title: Polar Curve Gallery
 description: Interactive p5.js MicroSim for polar curve gallery.
-image: /sims/polar-curve-gallery/polar-curve-gallery.png
+image: sims/polar-curve-gallery/polar-curve-gallery.png
 og:image: /sims/polar-curve-gallery/polar-curve-gallery.png
 twitter:image: /sims/polar-curve-gallery/polar-curve-gallery.png
 social:

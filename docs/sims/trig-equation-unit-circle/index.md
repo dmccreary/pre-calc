@@ -1,7 +1,7 @@
 ---
 title: Trig Equation Solution Unit Circle
 description: Interactive p5.js MicroSim for trig equation solution unit circle.
-image: /sims/trig-equation-unit-circle/trig-equation-unit-circle.png
+image: sims/trig-equation-unit-circle/trig-equation-unit-circle.png
 og:image: /sims/trig-equation-unit-circle/trig-equation-unit-circle.png
 twitter:image: /sims/trig-equation-unit-circle/trig-equation-unit-circle.png
 social:
