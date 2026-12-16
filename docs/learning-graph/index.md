@@ -1,6 +1,6 @@
 # Learning Graph for AP Pre-Calculus
 
-[Open Learning Graph Viewer Fullscreen](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
+[Open the Learning Graph Viewer Fullscreen](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
 
 <iframe src="../sims/graph-viewer/main.html" width="100%" height="600px" scrolling="no"></iframe>
 
